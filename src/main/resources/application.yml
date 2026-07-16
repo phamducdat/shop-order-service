@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: shop-order-service
+
+server:
+  port: 8081
